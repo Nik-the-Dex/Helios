@@ -34,7 +34,8 @@ public class NoteAssistCommands {
       DoubleSupplier xSupplier,
       DoubleSupplier ySupplier,
       DoubleSupplier omegaSupplier) {
-    PIDController turnPID = new PIDController(0.04, 0.0, 0.002);
+    @SuppressWarnings("resource")
+    PIDController turnPID = new PIDController(0.11, 0.0, 0.006);
 
     Command assistDrive =
         Commands.run(
